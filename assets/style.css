@@ -1,0 +1,18 @@
+:root{--bg:#f7f4ec;--ink:#000;--brand:#857251}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.75 "Source Code Pro",Menlo,monospace;overflow-x:clip}
+a{color:inherit;text-decoration:underline;text-underline-offset:2px}
+.bar{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:8px 20px;padding:14px max(4vw,16px);font-family:Roboto,Arial,sans-serif}
+.brand{font-weight:500;font-size:18px;text-decoration:none;color:#222}
+.bar nav{font-size:14px;color:#555}.bar nav a{text-decoration:none}
+main{max-width:860px;margin:0 auto;padding:24px max(4vw,16px) 64px}
+.name{font-family:Roboto,Arial,sans-serif;font-weight:500;color:var(--brand);text-align:center;font-size:26px;margin:24px 0 40px}
+.intro{display:grid;grid-template-columns:200px minmax(0,1fr);gap:24px;align-items:start}
+.intro img,.ph{width:200px;height:220px;object-fit:cover;background:#ddd6c6;display:grid;place-items:center;color:#857251;font:500 32px Roboto,Arial,sans-serif}
+.intro p{margin:0 0 14px}
+h2{font-family:Roboto,Arial,sans-serif;font-weight:500;text-align:center;font-size:20px;margin:56px 0 20px}
+ul.pubs{padding-left:20px}ul.pubs li{margin-bottom:24px}
+.pubs b{display:inline}.pubs p{margin:6px 0}
+.date{text-align:center;color:#666;margin-top:-28px}
+.contact{margin-top:56px}
+@media(max-width:600px){.intro{grid-template-columns:minmax(0,1fr)}.intro img,.ph{margin:0 auto}}

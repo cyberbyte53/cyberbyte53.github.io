@@ -1,0 +1,5 @@
+title: Naman Singh Rana
+email: namansinghrana53 (at) gmail.com
+markdown: kramdown
+permalink: /writing/:title/
+exclude: [README.md]

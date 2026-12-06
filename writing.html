@@ -1,0 +1,9 @@
+---
+layout: default
+title: Writing
+---
+<h1 class="name">Writing</h1>
+{% if site.posts.size == 0 %}<p>Nothing here yet.</p>{% endif %}
+<ul class="pubs">
+{% for post in site.posts %}<li><a href="{{ post.url | relative_url }}"><b>{{ post.title }}</b></a><p>{{ post.date | date: "%B %Y" }}</p></li>
+{% endfor %}</ul>
