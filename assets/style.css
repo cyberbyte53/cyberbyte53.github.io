@@ -5,7 +5,7 @@ a{color:inherit;text-decoration:underline;text-underline-offset:2px}
 .bar{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:8px 20px;padding:14px max(4vw,16px);font-family:Roboto,Arial,sans-serif}
 .brand{font-weight:500;font-size:18px;text-decoration:none;color:#222}
 .bar nav{font-size:14px;color:#555}.bar nav a{text-decoration:none}
-main{max-width:860px;margin:0 auto;padding:24px max(4vw,16px) 64px}
+main{max-width:1060px;margin:0 auto;padding:24px max(4vw,16px) 64px}
 .name{font-family:Roboto,Arial,sans-serif;font-weight:500;color:var(--brand);text-align:center;font-size:26px;margin:24px 0 40px}
 .intro{display:grid;grid-template-columns:200px minmax(0,1fr);gap:24px;align-items:start}
 .intro img,.ph{width:200px;height:220px;object-fit:cover;background:#ddd6c6;display:grid;place-items:center;color:#857251;font:500 32px Roboto,Arial,sans-serif}
